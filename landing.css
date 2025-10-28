@@ -1,0 +1,95 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #0f1e49ea;
+  color: #e0e1dd;
+  scroll-behavior: smooth; /* Enables smooth scrolling */
+}
+
+/* Hero Section */
+.hero {
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 2rem;
+}
+
+.hero h1 {
+  font-size: 3rem;
+  color: #ffffff;
+}
+
+.subtitle {
+  margin-top: 1rem;
+  font-size: 1.2rem;
+  color: #a8dadc;
+}
+
+.description {
+    margin-top: 1rem;
+    font-size: 1.2rem;
+    color: #a8dadc;
+}
+
+.btn {
+  margin-top: 2rem;
+  padding: 0.8rem 1.5rem;
+  background-color: #3323c7;
+  color: #fff;
+  font-weight: bold;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.btn:hover {
+  background-color: #47a0f3;
+}
+
+/* Projects Section */
+.projects {
+  height: 100vh;
+  background-color: #1b263b;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 3rem 1rem;
+}
+
+.projects h2 {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+  color: #f1faee;
+}
+
+.projects p {
+  max-width: 600px;
+  line-height: 1.6;
+  color: #a8dadc;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  .hero h1 {
+    font-size: 2.2rem;
+  }
+
+  .subtitle {
+    font-size: 1rem;
+  }
+
+  .btn {
+    padding: 0.7rem 1.2rem;
+  }
+}
